@@ -1,0 +1,78 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #fff0f5; /* pink muda */
+}
+
+/* NAVBAR */
+.navbar {
+    background: #ff69b4; /* pink */
+    color: white;
+    padding: 15px;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 200px;
+    background: #ffc0cb; /* pink soft */
+    height: 100vh;
+    padding: 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 10px 0;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.sidebar a:hover {
+    color: #ff1493; /* pink lebih gelap */
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+/* TABLE */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+}
+
+table th {
+    background: #ff69b4;
+    color: white;
+}
+
+table td, table th {
+    padding: 10px;
+    text-align: center;
+}
+
+/* FOOTER */
+.footer {
+    background: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
